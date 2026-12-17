@@ -1,105 +1,105 @@
 # U.S. Equities Investment Committee Report
 
-**Report:** Pre Market  
-**Generated:** 2026-12-16T16:23:53.609824-05:00  
-**Market data:** 2026-12-16  
+**Report:** Post Market  
+**Generated:** 2026-12-16T20:55:30.422181-05:00  
+**Market data:** 2026-12-15  
 **Horizon:** 3 months
 
 ## Market Snapshot
 
 - Eligible equities analyzed: **67**
-- Highest Combined Score: **CPA (75.8)**
+- Highest Combined Score: **CPA (75.6)**
 - Lowest Combined Score: **INTC (31.7)**
 
 ## Highest Conviction Long Ideas
 
 | # | Ticker | Company | Sector | Last | Target 3M | Potential | Prob. Up | Confidence | Score | Stop Loss | Take Profit | R/R | Recommendation | Position Status | Action | Recent Catalyst | Principal Risk |
 |---:|---|---|---|---:|---:|---:|---:|---|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | CPA | Copa Holdings, S.A. | Industrials | $154.76 | $177.76 | +$23.00 (+14.9%) | 66.5% | Medium | 75.8 | $145.76 (-5.8%) | $172.01 (+11.1%) | 1.9:1 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. | No material recent risk identified. |
-| 2 | V | Visa Inc. | Financial Services | $418.96 | $463.90 | +$44.94 (+10.7%) | 65.6% | Medium-High | 74.4 | $405.50 (-3.2%) | $452.66 (+8.0%) | 2.5:1 | Buy | Accumulate | Add on pullbacks. | 3 Mega-Cap Powerhouses Boosting Dividends Alongside Strong Sales and Earnings Growth Broadcom, Eli L | Visa (V) Plans €500 Million France Data Centre For EU Payments Visa (NYSE:V) plans a €500m investmen |
-| 3 | CCL | Carnival Corporation Ltd. | Consumer Cyclical | $28.68 | $32.89 | +$4.21 (+14.7%) | 65.4% | Medium | 74.1 | $27.03 (-5.8%) | $31.84 (+11.0%) | 1.9:1 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Carnival Q4 Earnings Preview: What To Expect From Upcoming Report Carnival stock heads into earnings | No material recent risk identified. |
-| 4 | META | Meta Platforms, Inc. | Communication Services | $677.91 | $790.20 | +$112.29 (+16.6%) | 65.3% | Medium-High | 73.9 | $636.36 (-6.1%) | $762.13 (+12.4%) | 2.0:1 | Buy | Accumulate | Add on pullbacks. | No material recent catalyst identified. | Four States Sue Anthropic, Meta, Other AI Firms to Suspend Advanced Model Development Four US states |
-| 5 | MA | Mastercard Incorporated | Financial Services | $642.64 | $720.46 | +$77.82 (+12.1%) | 64.5% | Medium-High | 72.6 | $621.52 (-3.3%) | $701.01 (+9.1%) | 2.8:1 | Buy | Accumulate | Add on pullbacks. | 3 Mega-Cap Powerhouses Boosting Dividends Alongside Strong Sales and Earnings Growth Broadcom, Eli L | No material recent risk identified. |
+| 1 | CPA | Copa Holdings, S.A. | Industrials | $157.27 | $179.37 | +$22.10 (+14.0%) | 66.4% | Medium | 75.6 | $148.25 (-5.7%) | $173.84 (+10.5%) | 1.8:1 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. | No material recent risk identified. |
+| 2 | IBM | International Business Machines Corporation | Technology | $265.64 | $287.08 | +$21.44 (+8.1%) | 64.5% | Medium | 72.6 | $250.03 (-5.9%) | $281.72 (+6.1%) | 1.0:1 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. | No material recent risk identified. |
+| 3 | V | Visa Inc. | Financial Services | $417.06 | $460.36 | +$43.30 (+10.4%) | 64.4% | Medium-High | 72.5 | $403.64 (-3.2%) | $449.54 (+7.8%) | 2.4:1 | Buy | Accumulate | Add on pullbacks. | Bitget Wallet partners with Reap on stablecoin-funded Visa credit card Bitget Wallet has partnered w | Visa (V) Plans €500 Million France Data Centre For EU Payments Visa (NYSE:V) plans a €500m investmen |
+| 4 | MA | Mastercard Incorporated | Financial Services | $639.88 | $717.35 | +$77.47 (+12.1%) | 64.0% | Medium-High | 71.9 | $619.08 (-3.3%) | $697.98 (+9.1%) | 2.8:1 | Buy | Accumulate | Add on pullbacks. | 3 Mega-Cap Powerhouses Boosting Dividends Alongside Strong Sales and Earnings Growth Broadcom, Eli L | No material recent risk identified. |
+| 5 | LLY | Eli Lilly and Company | Healthcare | $1,347.48 | $1,500.63 | +$153.15 (+11.4%) | 63.4% | Medium | 71.0 | $1,288.08 (-4.4%) | $1,462.34 (+8.5%) | 1.9:1 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Morgan Stanley Raises Its Eli Lilly Target to $1,795. Is It Still Too Low? Key TakeawaysMorgan Stanl | No material recent risk identified. |
 
 ## Top 20 Appreciation Opportunities
 
 | # | Ticker | Company | Sector | Last | Target 3M | Δ $ | Δ % | Prob. Up | Confidence | Score | Recommendation | Position Status | Action | Recent Catalyst / Risk |
 |---:|---|---|---|---:|---:|---:|---:|---:|---|---:|---|---|---|---|
-| 1 | CPA | Copa Holdings, S.A. | Industrials | $154.76 | $177.76 | +$23.00 | +14.9% | 66.5% | Medium | 75.8 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
-| 2 | V | Visa Inc. | Financial Services | $418.96 | $463.90 | +$44.94 | +10.7% | 65.6% | Medium-High | 74.4 | Buy | Accumulate | Add on pullbacks. | 3 Mega-Cap Powerhouses Boosting Dividends Alongside Strong Sales and Earnings Growth Broadcom, Eli L |
-| 3 | CCL | Carnival Corporation Ltd. | Consumer Cyclical | $28.68 | $32.89 | +$4.21 | +14.7% | 65.4% | Medium | 74.1 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Carnival Q4 Earnings Preview: What To Expect From Upcoming Report Carnival stock heads into earnings |
-| 4 | META | Meta Platforms, Inc. | Communication Services | $677.91 | $790.20 | +$112.29 | +16.6% | 65.3% | Medium-High | 73.9 | Buy | Accumulate | Add on pullbacks. | No material recent catalyst identified. |
-| 5 | MA | Mastercard Incorporated | Financial Services | $642.64 | $720.46 | +$77.82 | +12.1% | 64.5% | Medium-High | 72.6 | Buy | Accumulate | Add on pullbacks. | 3 Mega-Cap Powerhouses Boosting Dividends Alongside Strong Sales and Earnings Growth Broadcom, Eli L |
-| 6 | IBM | International Business Machines Corporation | Technology | $267.77 | $288.42 | +$20.65 | +7.7% | 64.4% | Medium | 72.5 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
-| 7 | TMO | Thermo Fisher Scientific Inc. | Healthcare | $698.45 | $766.36 | +$67.91 | +9.7% | 63.6% | Medium | 71.3 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
-| 8 | LLY | Eli Lilly and Company | Healthcare | $1,331.11 | $1,490.20 | +$159.09 | +12.0% | 63.5% | Medium-High | 71.1 | Buy | Accumulate | Add on pullbacks. | Morgan Stanley Raises Its Eli Lilly Target to $1,795. Is It Still Too Low? Key TakeawaysMorgan Stanl |
-| 9 | AAPL | Apple Inc. | Technology | $326.57 | $353.15 | +$26.58 | +8.1% | 61.7% | Medium | 68.3 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings Micron shares j |
-| 10 | COST | Costco Wholesale Corporation | Consumer Defensive | $1,013.51 | $1,107.50 | +$93.99 | +9.3% | 61.6% | Medium-High | 68.1 | Buy | Accumulate | Add on pullbacks. | Costco Wins Big From Gas Customers and Doomsday Preppers: How Toilet Paper, Bottled Water Help Retai |
-| 11 | ABBV | AbbVie Inc. | Healthcare | $284.50 | $313.28 | +$28.78 | +10.1% | 61.5% | Medium | 67.9 | Hold / Watch | Maintain | Maintain; await a stronger entry. | What Does AbbVie (ABBV) 60% DLBCL Risk Reduction Mean For Its Oncology Pipeline? AbbVie (NYSE: ABBV) |
-| 12 | AVGO | Broadcom Inc. | Technology | $360.68 | $433.93 | +$73.25 | +20.3% | 60.4% | Medium | 66.2 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally. Broadcom's adde |
-| 13 | MU | Micron Technology, Inc. | Technology | $801.79 | $1,074.87 | +$273.08 | +22.0% | 60.0% | Medium | 65.7 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
-| 14 | KO | The Coca-Cola Company | Consumer Defensive | $93.14 | $100.13 | +$6.99 | +7.5% | 59.6% | Medium | 65.0 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
-| 15 | VLO | Valero Energy Corporation | Energy | $333.48 | $373.08 | +$39.60 | +11.9% | 59.3% | Medium | 64.5 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Lower Oil Costs Set the Stage for Valero Energy's Refining Gains Lower crude costs and favorable gas |
-| 16 | RCL | Royal Caribbean Cruises Ltd. | Consumer Cyclical | $306.17 | $339.03 | +$32.86 | +10.7% | 58.8% | Medium | 63.7 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
-| 17 | TOST | Toast, Inc. | Technology | $31.43 | $35.62 | +$4.19 | +13.3% | 58.6% | Medium | 63.5 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
-| 18 | CVX | Chevron Corporation | Energy | $192.81 | $219.62 | +$26.81 | +13.9% | 58.5% | Medium-Low | 63.3 | Hold / Watch | Maintain | Maintain; await a stronger entry. | CVX vs. SU: Which 2027 Plan Offers Better Upside for Investors? Chevron and Suncor offer distinct 20 |
-| 19 | LIN | Linde plc | Basic Materials | $487.91 | $534.12 | +$46.21 | +9.5% | 58.3% | Medium | 63.0 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Linde (LIN) Hydrogen Backlog Reaches $11 Billion As Contracted Demand Takes Center Stage Linde (Nasd |
-| 20 | BRK-B | Berkshire Hathaway Inc. | Financial Services | $558.17 | $580.54 | +$22.37 | +4.0% | 57.9% | Medium | 62.4 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Is Berkshire Hathaway Still a Better Buy Than an S&P 500 Index Fund for 2027? Berkshire beat the mar |
+| 1 | CPA | Copa Holdings, S.A. | Industrials | $157.27 | $179.37 | +$22.10 | +14.0% | 66.4% | Medium | 75.6 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
+| 2 | IBM | International Business Machines Corporation | Technology | $265.64 | $287.08 | +$21.44 | +8.1% | 64.5% | Medium | 72.6 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
+| 3 | V | Visa Inc. | Financial Services | $417.06 | $460.36 | +$43.30 | +10.4% | 64.4% | Medium-High | 72.5 | Buy | Accumulate | Add on pullbacks. | Bitget Wallet partners with Reap on stablecoin-funded Visa credit card Bitget Wallet has partnered w |
+| 4 | MA | Mastercard Incorporated | Financial Services | $639.88 | $717.35 | +$77.47 | +12.1% | 64.0% | Medium-High | 71.9 | Buy | Accumulate | Add on pullbacks. | 3 Mega-Cap Powerhouses Boosting Dividends Alongside Strong Sales and Earnings Growth Broadcom, Eli L |
+| 5 | LLY | Eli Lilly and Company | Healthcare | $1,347.48 | $1,500.63 | +$153.15 | +11.4% | 63.4% | Medium | 71.0 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Morgan Stanley Raises Its Eli Lilly Target to $1,795. Is It Still Too Low? Key TakeawaysMorgan Stanl |
+| 6 | META | Meta Platforms, Inc. | Communication Services | $657.72 | $767.05 | +$109.33 | +16.6% | 62.2% | Medium | 69.1 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
+| 7 | CCL | Carnival Corporation Ltd. | Consumer Cyclical | $28.31 | $32.18 | +$3.87 | +13.7% | 61.8% | Medium | 68.4 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Dear Carnival Stock Fans, Mark Your Calendars for December 18 As Carnival gears up for its Q4 earnin |
+| 8 | AAPL | Apple Inc. | Technology | $327.68 | $353.31 | +$25.63 | +7.8% | 61.3% | Medium | 67.7 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings Micron shares j |
+| 9 | COST | Costco Wholesale Corporation | Consumer Defensive | $1,011.81 | $1,105.23 | +$93.42 | +9.2% | 61.3% | Medium | 67.7 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Costco Wins Big From Gas Customers and Doomsday Preppers: How Toilet Paper, Bottled Water Help Retai |
+| 10 | ABBV | AbbVie Inc. | Healthcare | $280.53 | $308.53 | +$28.00 | +10.0% | 59.7% | Medium | 65.2 | Hold / Watch | Maintain | Maintain; await a stronger entry. | What Does AbbVie (ABBV) 60% DLBCL Risk Reduction Mean For Its Oncology Pipeline? AbbVie (NYSE: ABBV) |
+| 11 | MCD | McDonald's Corporation | Consumer Cyclical | $282.71 | $301.20 | +$18.49 | +6.5% | 59.6% | Medium | 65.0 | Hold / Watch | Maintain | Maintain; await a stronger entry. | What Is McDonald's (MCD) Facing As Franchisees Push Back On Costly Upgrades? McDonald's (NYSE:MCD) f |
+| 12 | AVGO | Broadcom Inc. | Technology | $349.95 | $425.59 | +$75.64 | +21.6% | 59.5% | Medium | 64.8 | Hold / Watch | Maintain | Maintain; await a stronger entry. | SpaceX partners with Broadcom to develop custom AI chip, Reuters reports Investing.com -- SpaceX (NA |
+| 13 | KO | The Coca-Cola Company | Consumer Defensive | $93.33 | $100.26 | +$6.93 | +7.4% | 59.5% | Medium | 64.8 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
+| 14 | VLO | Valero Energy Corporation | Energy | $327.20 | $369.09 | +$41.89 | +12.8% | 59.2% | Medium | 64.4 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Lower Oil Costs Set the Stage for Valero Energy's Refining Gains Lower crude costs and favorable gas |
+| 15 | TOST | Toast, Inc. | Technology | $31.06 | $35.41 | +$4.35 | +14.0% | 58.8% | Medium | 63.8 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
+| 16 | RCL | Royal Caribbean Cruises Ltd. | Consumer Cyclical | $309.47 | $341.06 | +$31.59 | +10.2% | 58.7% | Medium | 63.6 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
+| 17 | TMO | Thermo Fisher Scientific Inc. | Healthcare | $662.67 | $727.55 | +$64.88 | +9.8% | 58.3% | Medium | 62.9 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
+| 18 | DAL | Delta Air Lines, Inc. | Industrials | $80.37 | $92.03 | +$11.66 | +14.5% | 58.3% | Medium | 62.9 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Delta Air Lines Is Up 18% in 2026: Take Profits, or Buy More? Key TakeawaysDelta Air Lines is up 18% |
+| 19 | MU | Micron Technology, Inc. | Technology | $743.26 | $1,030.76 | +$287.50 | +22.0% | 58.1% | Medium | 62.7 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. |
+| 20 | BRK-B | Berkshire Hathaway Inc. | Financial Services | $554.25 | $578.37 | +$24.12 | +4.4% | 58.1% | Medium | 62.6 | Hold / Watch | Maintain | Maintain; await a stronger entry. | Is Berkshire Hathaway Still a Better Buy Than an S&P 500 Index Fund for 2027? Berkshire beat the mar |
 
 ## Highest Conviction Short Ideas
 
 | # | Ticker | Company | Sector | Last | Target 3M | Potential | Prob. Down | Confidence | Score | Stop Loss | Take Profit | R/R | Recommendation | Position Status | Action | Recent Catalyst | Principal Risk |
 |---:|---|---|---|---:|---:|---:|---:|---|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | INTC | Intel Corporation | Technology | $53.65 | $64.68 | +$11.03 (+20.6%) | 61.7% | Medium | 31.7 | $48.82 (-9.0%) | $61.92 (+15.4%) | 1.7:1 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. | Intel Climbs 3% Despite Cantor Fitzgerald Cutting Its Price Target to $60 From $90 as Chip Stocks Ra |
-| 2 | BA | The Boeing Company | Industrials | $150.52 | $179.16 | +$28.64 (+19.0%) | 56.5% | Medium-Low | 39.8 | $142.25 (-5.5%) | $172.00 (+14.3%) | 2.6:1 | Hold | Maintain | Maintain existing exposure. | BAE Systems (LSE:BA.), Why Is It Getting So Much Attention Today? BAE Systems (LSE:BA.) has just sec | Boeing Layoffs Hit Puget Sound: 835 Jobs to Go Next Month, Weeks After Report of 2,500 Planned Cuts  |
-| 3 | GS | The Goldman Sachs Group, Inc. | Financial Services | $792.94 | $867.03 | +$74.09 (+9.3%) | 54.0% | Medium | 43.7 | $752.51 (-5.1%) | $848.51 (+7.0%) | 1.4:1 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. | No material recent risk identified. |
-| 4 | FCX | Freeport-McMoRan Inc. | Basic Materials | $48.11 | $57.66 | +$9.55 (+19.9%) | 53.1% | Medium | 45.1 | $44.34 (-7.8%) | $55.27 (+14.9%) | 1.9:1 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. | No material recent risk identified. |
-| 5 | QCOM | QUALCOMM Incorporated | Technology | $157.21 | $166.84 | +$9.63 (+6.1%) | 52.4% | Medium-Low | 46.3 | $143.88 (-8.5%) | $164.43 (+4.6%) | 0.5:1 | Hold | Maintain | Maintain existing exposure. | Is Qualcomm Stock As Undervalued As It Looks? If you own Qualcomm or have been watching it fall, the | CVS or Qualcomm: The One Dividend Stock I’d Hold for the Next 20 Years Key TakeawaysCVS Health and Q |
+| 1 | INTC | Intel Corporation | Technology | $51.32 | $63.40 | +$12.08 (+22.0%) | 61.7% | Medium | 31.7 | $46.70 (-9.0%) | $59.53 (+16.0%) | 1.8:1 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. | Intel Climbs 3% Despite Cantor Fitzgerald Cutting Its Price Target to $60 From $90 as Chip Stocks Ra |
+| 2 | BA | The Boeing Company | Industrials | $150.17 | $179.02 | +$28.85 (+19.2%) | 56.2% | Medium-Low | 40.3 | $141.61 (-5.7%) | $171.81 (+14.4%) | 2.5:1 | Hold | Maintain | Maintain existing exposure. | BAE Systems (LSE:BA.), Why Is It Getting So Much Attention Today? BAE Systems (LSE:BA.) has just sec | No material recent risk identified. |
+| 3 | GS | The Goldman Sachs Group, Inc. | Financial Services | $773.76 | $856.09 | +$82.33 (+10.6%) | 54.0% | Medium | 43.8 | $733.23 (-5.2%) | $835.51 (+8.0%) | 1.5:1 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. | No material recent risk identified. |
+| 4 | MS | Morgan Stanley | Financial Services | $158.24 | $176.34 | +$18.10 (+11.4%) | 53.6% | Medium | 44.4 | $150.21 (-5.1%) | $171.81 (+8.6%) | 1.7:1 | Hold | Maintain | Maintain existing exposure. | Chips Price in “Almost No Forward Earnings Growth,” per Morgan Stanley’s Mike Wilson. That’s a Gap N | General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views Morgan Stanley cut |
+| 5 | FCX | Freeport-McMoRan Inc. | Basic Materials | $47.79 | $57.45 | +$9.66 (+20.2%) | 53.3% | Medium | 44.9 | $43.90 (-8.1%) | $55.03 (+15.2%) | 1.9:1 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. | No material recent risk identified. |
 
 ## Top 20 Decline Risks
 
 | # | Ticker | Company | Sector | Last | Target 3M | Δ $ | Δ % | Prob. Down | Confidence | Score | Recommendation | Position Status | Action | Recent Catalyst / Risk |
 |---:|---|---|---|---:|---:|---:|---:|---:|---|---:|---|---|---|---|
-| 1 | INTC | Intel Corporation | Technology | $53.65 | $64.68 | +$11.03 | +20.6% | 61.7% | Medium | 31.7 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. |
-| 2 | BA | The Boeing Company | Industrials | $150.52 | $179.16 | +$28.64 | +19.0% | 56.5% | Medium-Low | 39.8 | Hold | Maintain | Maintain existing exposure. | BAE Systems (LSE:BA.), Why Is It Getting So Much Attention Today? BAE Systems (LSE:BA.) has just sec |
-| 3 | GS | The Goldman Sachs Group, Inc. | Financial Services | $792.94 | $867.03 | +$74.09 | +9.3% | 54.0% | Medium | 43.7 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. |
-| 4 | FCX | Freeport-McMoRan Inc. | Basic Materials | $48.11 | $57.66 | +$9.55 | +19.9% | 53.1% | Medium | 45.1 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. |
-| 5 | QCOM | QUALCOMM Incorporated | Technology | $157.21 | $166.84 | +$9.63 | +6.1% | 52.4% | Medium-Low | 46.3 | Hold | Maintain | Maintain existing exposure. | Is Qualcomm Stock As Undervalued As It Looks? If you own Qualcomm or have been watching it fall, the |
-| 6 | BAC | Bank of America Corporation | Financial Services | $44.78 | $51.04 | +$6.26 | +14.0% | 52.3% | Medium-Low | 46.4 | Hold | Maintain | Maintain existing exposure. | Applied Materials Has Tumbled Since June: Why Bank of America Still Sees 28% Upside Key TakeawaysBan |
-| 7 | MS | Morgan Stanley | Financial Services | $161.36 | $179.08 | +$17.72 | +11.0% | 52.3% | Medium-Low | 46.4 | Hold | Maintain | Maintain existing exposure. | The Market Prices “Roughly a 7% Contraction” in 2027 Earnings, per Morgan Stanley. Its Forecast Is 1 |
-| 8 | ETN | Eaton Corporation plc | Industrials | $315.24 | $366.96 | +$51.72 | +16.4% | 52.3% | Medium-Low | 46.4 | Hold | Maintain | Maintain existing exposure. | Eaton Stock Overvalued: Is it Still Worth Buying for Long-Term Growth? Eaton's AI data center exposu |
-| 9 | MRVL | Marvell Technology, Inc. | Technology | $159.15 | $196.57 | +$37.42 | +22.0% | 51.2% | Medium | 48.1 | Hold | Maintain | Maintain existing exposure. | 2 AI Infrastructure Stocks to Watch in 2027 as Demand for Faster Networks Grows Marvell Technology a |
-| 10 | SLB | SLB N.V. | Energy | $41.90 | $49.74 | +$7.84 | +18.7% | 50.9% | Medium-Low | 48.6 | Hold | Maintain | Maintain existing exposure. | Is SLB Stock Overvalued At 20 Times Earnings? If you own SLB because you expect oil to go up, the pa |
-| 11 | GOOGL | Alphabet Inc. | Communication Services | $266.00 | $315.70 | +$49.70 | +18.7% | 50.7% | Medium | 48.9 | Hold | Maintain | Maintain existing exposure. | Consumers Don’t Care About Advertisers’ Silos: Google’s Ravi Viswanathan RANCHO PALOS VERDES, Calif. |
-| 12 | JNJ | Johnson & Johnson | Healthcare | $253.50 | $265.82 | +$12.32 | +4.9% | 50.6% | Medium | 49.0 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. |
-| 13 | DE | Deere & Company | Industrials | $604.01 | $642.47 | +$38.46 | +6.4% | 50.6% | Medium | 49.1 | Hold | Maintain | Maintain existing exposure. | DE vs. AGCO: Which Farm Equipment Stock Is the Better Bet Now? Deere and AGCO face weaker farm incom |
-| 14 | NCLH | Norwegian Cruise Line Holdings Ltd. | Consumer Cyclical | $17.87 | $18.53 | +$0.66 | +3.7% | 50.5% | Medium | 49.2 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. |
-| 15 | NVDA | NVIDIA Corporation | Technology | $123.28 | $166.62 | +$43.34 | +22.0% | 50.3% | Medium | 49.5 | Hold | Maintain | Maintain existing exposure. | Nvidia has shed 51% of its market cap in just 49 trading sessions. What now? Yahoo Finance Executive |
-| 16 | MRK | Merck & Co., Inc. | Healthcare | $134.27 | $145.12 | +$10.85 | +8.1% | 50.1% | Medium | 49.9 | Hold | Maintain | Maintain existing exposure. | 3 Patients Die in Merck Blood Cancer Drug Trial Researchers reported three deaths among 128 patients |
-| 17 | LRCX | Lam Research Corporation | Technology | $184.87 | $248.89 | +$64.02 | +22.0% | 49.7% | Medium-Low | 50.4 | Hold | Maintain | Maintain existing exposure. | Lam Research (LRCX) Commits $25 Million To Semiconductor Partnership Lam Research (NasdaqGS:LRCX) ag |
-| 18 | UAL | United Airlines Holdings, Inc. | Industrials | $104.75 | $123.62 | +$18.87 | +18.0% | 49.6% | Medium | 50.7 | Hold | Maintain | Maintain existing exposure. | Why Did United Airlines Stock Jump Friday? United Airlines stock rose 10.8% on Friday, December 11.  |
-| 19 | AXP | American Express Company | Financial Services | $289.07 | $320.08 | +$31.01 | +10.7% | 49.3% | Medium | 51.1 | Hold | Maintain | Maintain existing exposure. | American Express falls 2.8% amid weakness in financial stocks Investing.com -- American Express (NYS |
-| 20 | CAT | Caterpillar Inc. | Industrials | $544.63 | $643.99 | +$99.36 | +18.2% | 49.3% | Medium-Low | 51.1 | Hold | Maintain | Maintain existing exposure. | Caterpillar Stocks Climb 4.4% After Barclays Upgrade Despite Target Cut to $625 Barclays moves to Ov |
+| 1 | INTC | Intel Corporation | Technology | $51.32 | $63.40 | +$12.08 | +22.0% | 61.7% | Medium | 31.7 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. |
+| 2 | BA | The Boeing Company | Industrials | $150.17 | $179.02 | +$28.85 | +19.2% | 56.2% | Medium-Low | 40.3 | Hold | Maintain | Maintain existing exposure. | BAE Systems (LSE:BA.), Why Is It Getting So Much Attention Today? BAE Systems (LSE:BA.) has just sec |
+| 3 | GS | The Goldman Sachs Group, Inc. | Financial Services | $773.76 | $856.09 | +$82.33 | +10.6% | 54.0% | Medium | 43.8 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. |
+| 4 | MS | Morgan Stanley | Financial Services | $158.24 | $176.34 | +$18.10 | +11.4% | 53.6% | Medium | 44.4 | Hold | Maintain | Maintain existing exposure. | Chips Price in “Almost No Forward Earnings Growth,” per Morgan Stanley’s Mike Wilson. That’s a Gap N |
+| 5 | FCX | Freeport-McMoRan Inc. | Basic Materials | $47.79 | $57.45 | +$9.66 | +20.2% | 53.3% | Medium | 44.9 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. |
+| 6 | MRVL | Marvell Technology, Inc. | Technology | $149.16 | $189.39 | +$40.23 | +22.0% | 53.1% | Medium | 45.2 | Hold | Maintain | Maintain existing exposure. | 2 AI Infrastructure Stocks to Watch in 2027 as Demand for Faster Networks Grows Marvell Technology a |
+| 7 | AMD | Advanced Micro Devices, Inc. | Technology | $415.79 | $502.09 | +$86.30 | +20.8% | 52.5% | Medium | 46.1 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. |
+| 8 | GOOGL | Alphabet Inc. | Communication Services | $262.57 | $311.63 | +$49.06 | +18.7% | 52.4% | Medium | 46.2 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. |
+| 9 | BAC | Bank of America Corporation | Financial Services | $44.21 | $50.66 | +$6.45 | +14.6% | 52.4% | Medium-Low | 46.2 | Hold | Maintain | Maintain existing exposure. | Applied Materials Has Tumbled Since June: Why Bank of America Still Sees 28% Upside Key TakeawaysBan |
+| 10 | ETN | Eaton Corporation plc | Industrials | $306.34 | $358.56 | +$52.22 | +17.0% | 52.3% | Medium-Low | 46.4 | Hold | Maintain | Maintain existing exposure. | Eaton Stock Overvalued: Is it Still Worth Buying for Long-Term Growth? Eaton's AI data center exposu |
+| 11 | QCOM | QUALCOMM Incorporated | Technology | $145.98 | $160.55 | +$14.57 | +10.0% | 51.9% | Medium-Low | 47.1 | Hold | Maintain | Maintain existing exposure. | Is Qualcomm Stock As Undervalued As It Looks? If you own Qualcomm or have been watching it fall, the |
+| 12 | SLB | SLB N.V. | Energy | $41.79 | $49.65 | +$7.86 | +18.8% | 50.9% | Medium-Low | 48.6 | Hold | Maintain | Maintain existing exposure. | Is SLB Stock Overvalued At 20 Times Earnings? If you own SLB because you expect oil to go up, the pa |
+| 13 | DE | Deere & Company | Industrials | $612.11 | $646.79 | +$34.68 | +5.7% | 50.8% | Medium | 48.8 | Hold | Maintain | Maintain existing exposure. | DE vs. AGCO: Which Farm Equipment Stock Is the Better Bet Now? Deere and AGCO face weaker farm incom |
+| 14 | NCLH | Norwegian Cruise Line Holdings Ltd. | Consumer Cyclical | $17.75 | $18.44 | +$0.69 | +3.9% | 50.8% | Medium | 48.8 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. |
+| 15 | DELL | Dell Technologies Inc. | Technology | $298.30 | $369.11 | +$70.81 | +22.0% | 50.6% | Medium | 49.1 | Hold | Maintain | Maintain existing exposure. | Billionaire wealth hit a record $19.7 trillion this year. Elon Musk, Jeff Bezos, and Michael Dell ga |
+| 16 | MRK | Merck & Co., Inc. | Healthcare | $135.94 | $145.75 | +$9.81 | +7.2% | 50.6% | Medium | 49.1 | Hold | Maintain | Maintain existing exposure. | 3 Patients Die in Merck Blood Cancer Drug Trial Researchers reported three deaths among 128 patients |
+| 17 | CAT | Caterpillar Inc. | Industrials | $528.50 | $627.47 | +$98.97 | +18.7% | 50.4% | Medium-Low | 49.4 | Hold | Maintain | Maintain existing exposure. | Caterpillar Stocks Climb 4.4% After Barclays Upgrade Despite Target Cut to $625 Barclays moves to Ov |
+| 18 | NVDA | NVIDIA Corporation | Technology | $119.22 | $164.19 | +$44.97 | +22.0% | 50.3% | Medium | 49.5 | Hold | Maintain | Maintain existing exposure. | Nvidia has shed 51% of its market cap in just 49 trading sessions. What now? Yahoo Finance Executive |
+| 19 | LRCX | Lam Research Corporation | Technology | $171.27 | $240.72 | +$69.45 | +22.0% | 49.7% | Medium-Low | 50.4 | Hold | Maintain | Maintain existing exposure. | Lam Research (LRCX) Commits $25 Million To Semiconductor Partnership Lam Research (NasdaqGS:LRCX) ag |
+| 20 | KLAC | KLA Corporation | Technology | $132.71 | $163.85 | +$31.14 | +22.0% | 49.6% | Medium-Low | 50.6 | Hold | Maintain | Maintain existing exposure. | KLA Stock Rises 16% in a Year: Here is Why You Should Buy the Stock KLAC's strong AI-driven demand,  |
 
 ## Strategic Watchlist
 
 | Ticker | Company | Sector | Last | Target 3M | Δ $ | Δ % | Probability | Confidence | Score | Stop Loss | Take Profit | R/R | Recommendation | Position Status | Action | Recent Catalyst | Principal Risk |
 |---|---|---|---:|---:|---:|---:|---:|---|---:|---:|---:|---:|---|---|---|---|---|
-| PPG | PPG Industries, Inc. | Basic Materials | $113.20 | $123.65 | +$10.45 | +9.2% | 56.7% | Medium | 60.4 | $107.46 (-5.1%) | $121.04 (+6.9%) | 1.4:1 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. | No material recent risk identified. |
-| CPA | Copa Holdings, S.A. | Industrials | $154.76 | $177.76 | +$23.00 | +14.9% | 66.5% | Medium | 75.8 | $145.76 (-5.8%) | $172.01 (+11.1%) | 1.9:1 | Hold / Watch | Maintain | Maintain; await a stronger entry. Below general liquidity threshold. | No material recent catalyst identified. | No material recent risk identified. |
-| AMD | Advanced Micro Devices, Inc. | Technology | $454.45 | $542.39 | +$87.94 | +19.4% | 56.1% | Medium | 59.6 | $413.55 (-9.0%) | $520.40 (+14.5%) | 1.6:1 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. | No material recent risk identified. |
-| NVDA | NVIDIA Corporation | Technology | $123.28 | $166.62 | +$43.34 | +22.0% | 49.7% | Medium | 49.5 | $112.18 (-9.0%) | $143.00 (+16.0%) | 1.8:1 | Hold | Maintain | Maintain existing exposure. | Nvidia has shed 51% of its market cap in just 49 trading sessions. What now? Yahoo Finance Executive | No material recent risk identified. |
-| QCOM | QUALCOMM Incorporated | Technology | $157.21 | $166.84 | +$9.63 | +6.1% | 47.6% | Medium-Low | 46.3 | $143.88 (-8.5%) | $164.43 (+4.6%) | 0.5:1 | Hold | Maintain | Maintain existing exposure. | Is Qualcomm Stock As Undervalued As It Looks? If you own Qualcomm or have been watching it fall, the | CVS or Qualcomm: The One Dividend Stock I’d Hold for the Next 20 Years Key TakeawaysCVS Health and Q |
+| PPG | PPG Industries, Inc. | Basic Materials | $114.10 | $123.95 | +$9.85 | +8.6% | 56.1% | Medium | 59.6 | $108.36 (-5.0%) | $121.49 (+6.5%) | 1.3:1 | Hold / Watch | Maintain | Maintain; await a stronger entry. | No material recent catalyst identified. | No material recent risk identified. |
+| CPA | Copa Holdings, S.A. | Industrials | $157.27 | $179.37 | +$22.10 | +14.0% | 66.4% | Medium | 75.6 | $148.25 (-5.7%) | $173.84 (+10.5%) | 1.8:1 | Hold / Watch | Maintain | Maintain; await a stronger entry. Below general liquidity threshold. | No material recent catalyst identified. | No material recent risk identified. |
+| AMD | Advanced Micro Devices, Inc. | Technology | $415.79 | $502.09 | +$86.30 | +20.8% | 47.5% | Medium | 46.1 | $378.37 (-9.0%) | $480.52 (+15.6%) | 1.7:1 | Hold | Maintain | Maintain existing exposure. | No material recent catalyst identified. | No material recent risk identified. |
+| NVDA | NVIDIA Corporation | Technology | $119.22 | $164.19 | +$44.97 | +22.0% | 49.7% | Medium | 49.5 | $108.49 (-9.0%) | $138.30 (+16.0%) | 1.8:1 | Hold | Maintain | Maintain existing exposure. | Nvidia has shed 51% of its market cap in just 49 trading sessions. What now? Yahoo Finance Executive | No material recent risk identified. |
+| QCOM | QUALCOMM Incorporated | Technology | $145.98 | $160.55 | +$14.57 | +10.0% | 48.1% | Medium-Low | 47.1 | $133.18 (-8.8%) | $156.91 (+7.5%) | 0.8:1 | Hold | Maintain | Maintain existing exposure. | Is Qualcomm Stock As Undervalued As It Looks? If you own Qualcomm or have been watching it fall, the | CVS or Qualcomm: The One Dividend Stock I’d Hold for the Next 20 Years Key TakeawaysCVS Health and Q |
 
 ## Changes vs Previous Report
 
-**Long ranking changes recorded:** 23
+**Long ranking changes recorded:** 25
 
-**Short ranking changes recorded:** 25
+**Short ranking changes recorded:** 24
 
 ## Trading Signals
 
-**Buy / Accumulate:** V, META, MA, LLY, COST, CVX, LIN
+**Buy / Accumulate:** V, MA, COST, ABBV
 
 **Reduce / Sell:** None
 
